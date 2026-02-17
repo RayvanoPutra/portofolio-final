@@ -36,7 +36,7 @@ const experiences = [
     company: "BCA",
     role: "Intern – Corporate Strategy & Planning",
     period: "Juli 2025",
-    description: "Berperan aktif dalam proses Quality Assurance (QA) untuk pengembangan aplikasi internal dan membantu analisis budgeting perusahaan.",
+    description: "Berperan aktif dalam proses Quality Assurance (QA) untuk pengembangan aplikasi internal dan membantu input data budget ke dalam sistem.",
     type: "Work"
   },
   {
